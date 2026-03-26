@@ -1,0 +1,2 @@
+# This plugin requires pandoc to be installed on the system
+# No Python dependencies required

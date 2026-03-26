@@ -1,0 +1,5 @@
+name: astrbot_plugin_pandoc
+author: Rorange
+version: 0.0.1
+desc: Pandoc document format conversion plugin. Use /pandoc <TARGET_TYPE> to convert documents.
+repo: https://github.com/Rorangeeee/astrbot_plugin_pandoc

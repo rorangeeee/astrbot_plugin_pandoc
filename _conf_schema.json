@@ -1,0 +1,14 @@
+{
+  "pandoc_path": {
+    "description": "Pandoc executable path",
+    "type": "string",
+    "hint": "Leave empty to use 'pandoc' from PATH. Specify full path if pandoc is not in PATH.",
+    "default": ""
+  },
+  "wait_timeout": {
+    "description": "File receive window timeout (seconds)",
+    "type": "int",
+    "hint": "How long to wait for file upload after /pandoc command",
+    "default": 30
+  }
+}
